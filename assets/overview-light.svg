@@ -8,13 +8,13 @@
 
   <!-- KPI strip -->
   
-    <text x="24" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">921</text>
+    <text x="24" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">922</text>
     <text x="24" y="88" font-size="12" fill="#5c667a" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Contributions (12m)</text>
-    <text x="148" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">191</text>
+    <text x="148" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">190</text>
     <text x="148" y="88" font-size="12" fill="#5c667a" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Stars earned</text>
-    <text x="272" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">29</text>
+    <text x="272" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">20</text>
     <text x="272" y="88" font-size="12" fill="#5c667a" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Owned repos</text>
-    <text x="396" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">24d</text>
+    <text x="396" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">25d</text>
     <text x="396" y="88" font-size="12" fill="#5c667a" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Longest streak</text>
 
   <!-- Subtle divider -->
@@ -48,7 +48,7 @@
     <rect x="426" y="166" width="12" height="66" rx="3" fill="#5c667a" opacity="0.45" />
     <rect x="445" y="148" width="12" height="84" rx="3" fill="#15803d" opacity="1" />
     <rect x="463" y="181" width="12" height="51" rx="3" fill="#5c667a" opacity="0.45" />
-    <rect x="481" y="228" width="12" height="4" rx="3" fill="#15803d" opacity="1" />
+    <rect x="481" y="224" width="12" height="8" rx="3" fill="#15803d" opacity="1" />
   <text x="24" y="256" font-size="11" fill="#5c667a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2026-06</text>
   <text x="496" y="256" text-anchor="end" font-size="11" fill="#5c667a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2026-12 · peak 96/wk</text>
 
@@ -57,21 +57,21 @@
 
   <!-- Right: Language share -->
   <text x="536" y="132" font-size="12" fill="#4b5565" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Codebase composition</text>
-  <rect x="536" y="148" width="190" height="10" rx="2" fill="#15803d" />
-    <rect x="728" y="148" width="59" height="10" rx="2" fill="#475569" />
-    <rect x="789" y="148" width="20" height="10" rx="2" fill="#94a3b8" />
-    <rect x="811" y="148" width="3" height="10" rx="2" fill="#cbd5e1" />
+  <rect x="536" y="148" width="116" height="10" rx="2" fill="#15803d" />
+    <rect x="654" y="148" width="102" height="10" rx="2" fill="#475569" />
+    <rect x="758" y="148" width="39" height="10" rx="2" fill="#94a3b8" />
+    <rect x="799" y="148" width="15" height="10" rx="2" fill="#cbd5e1" />
   
     <circle cx="541" cy="180" r="4" fill="#15803d" />
-    <text x="554" y="184" font-size="13" fill="#111827" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">TypeScript</text>
-    <text x="816" y="184" text-anchor="end" font-size="12" fill="#4b5565" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">68.5%</text>
+    <text x="554" y="184" font-size="13" fill="#111827" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">JavaScript</text>
+    <text x="816" y="184" text-anchor="end" font-size="12" fill="#4b5565" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">42.0%</text>
     <circle cx="541" cy="204" r="4" fill="#475569" />
-    <text x="554" y="208" font-size="13" fill="#111827" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">JavaScript</text>
-    <text x="816" y="208" text-anchor="end" font-size="12" fill="#4b5565" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">21.7%</text>
+    <text x="554" y="208" font-size="13" fill="#111827" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">EJS</text>
+    <text x="816" y="208" text-anchor="end" font-size="12" fill="#4b5565" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">37.2%</text>
     <circle cx="541" cy="228" r="4" fill="#94a3b8" />
-    <text x="554" y="232" font-size="13" fill="#111827" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">EJS</text>
-    <text x="816" y="232" text-anchor="end" font-size="12" fill="#4b5565" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">7.9%</text>
+    <text x="554" y="232" font-size="13" fill="#111827" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">TypeScript</text>
+    <text x="816" y="232" text-anchor="end" font-size="12" fill="#4b5565" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">14.8%</text>
     <circle cx="541" cy="252" r="4" fill="#cbd5e1" />
     <text x="554" y="256" font-size="13" fill="#111827" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Other</text>
-    <text x="816" y="256" text-anchor="end" font-size="12" fill="#4b5565" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1.9%</text>
+    <text x="816" y="256" text-anchor="end" font-size="12" fill="#4b5565" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">6.0%</text>
 </svg>
