@@ -3,7 +3,6 @@ name: Update Profile Assets
 on:
   schedule:
     - cron: "0 */6 * * *"
-  push:
   workflow_dispatch:
 
 jobs:
@@ -14,34 +13,23 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate activity graph (dark)
-        uses: maurodesouza/github-readme-activity-graph-action@v1
+      - uses: actions/setup-node@v4
         with:
-          username: aymenelouadi
-          options: "theme=tokyo-night&hide_border=true&bg_color=00000000&area=true&point=8a2be2"
-          output_path: dist/activity-graph-dark.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          node-version: 22
 
-      - name: Generate activity graph (light)
-        uses: maurodesouza/github-readme-activity-graph-action@v1
-        with:
-          username: aymenelouadi
-          options: "theme=minimal&hide_border=true&bg_color=ffffff&area=true&point=8a2be2"
-          output_path: dist/activity-graph.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Generate contribution snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: aymenelouadi
-          outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Publish assets to the output branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
+      - name: Generate profile overview cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_USERNAME: aymenelouadi
+        run: node scripts/generate-profile-cards.mjs
+
+      - name: Commit updated SVG assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/overview-dark.svg assets/overview-light.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh profile overview cards"
+            git push
+          fi
