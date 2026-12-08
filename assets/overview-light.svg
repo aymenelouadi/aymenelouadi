@@ -8,9 +8,9 @@
 
   <!-- KPI strip -->
   
-    <text x="24" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">926</text>
+    <text x="24" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">929</text>
     <text x="24" y="88" font-size="12" fill="#5c667a" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Contributions (12m)</text>
-    <text x="148" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">190</text>
+    <text x="148" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">191</text>
     <text x="148" y="88" font-size="12" fill="#5c667a" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Stars earned</text>
     <text x="272" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">21</text>
     <text x="272" y="88" font-size="12" fill="#5c667a" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Owned repos</text>
@@ -57,20 +57,20 @@
 
   <!-- Right: Language share -->
   <text x="536" y="132" font-size="12" fill="#4b5565" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Codebase composition</text>
-  <rect x="536" y="148" width="114" height="10" rx="2" fill="#15803d" />
-    <rect x="652" y="148" width="100" height="10" rx="2" fill="#475569" />
-    <rect x="754" y="148" width="44" height="10" rx="2" fill="#94a3b8" />
-    <rect x="800" y="148" width="14" height="10" rx="2" fill="#cbd5e1" />
+  <rect x="536" y="148" width="113" height="10" rx="2" fill="#15803d" />
+    <rect x="651" y="148" width="100" height="10" rx="2" fill="#475569" />
+    <rect x="753" y="148" width="44" height="10" rx="2" fill="#94a3b8" />
+    <rect x="799" y="148" width="15" height="10" rx="2" fill="#cbd5e1" />
   
     <circle cx="541" cy="180" r="4" fill="#15803d" />
     <text x="554" y="184" font-size="13" fill="#111827" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">JavaScript</text>
-    <text x="816" y="184" text-anchor="end" font-size="12" fill="#4b5565" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">41.3%</text>
+    <text x="816" y="184" text-anchor="end" font-size="12" fill="#4b5565" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">41.2%</text>
     <circle cx="541" cy="204" r="4" fill="#475569" />
     <text x="554" y="208" font-size="13" fill="#111827" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">EJS</text>
     <text x="816" y="208" text-anchor="end" font-size="12" fill="#4b5565" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">36.5%</text>
     <circle cx="541" cy="228" r="4" fill="#94a3b8" />
     <text x="554" y="232" font-size="13" fill="#111827" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">TypeScript</text>
-    <text x="816" y="232" text-anchor="end" font-size="12" fill="#4b5565" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">16.3%</text>
+    <text x="816" y="232" text-anchor="end" font-size="12" fill="#4b5565" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">16.4%</text>
     <circle cx="541" cy="252" r="4" fill="#cbd5e1" />
     <text x="554" y="256" font-size="13" fill="#111827" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Other</text>
     <text x="816" y="256" text-anchor="end" font-size="12" fill="#4b5565" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">5.9%</text>
