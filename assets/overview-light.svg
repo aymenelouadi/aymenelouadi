@@ -8,7 +8,7 @@
 
   <!-- KPI strip -->
   
-    <text x="24" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">957</text>
+    <text x="24" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">960</text>
     <text x="24" y="88" font-size="12" fill="#5c667a" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Contributions (12m)</text>
     <text x="148" y="68" font-size="24" font-weight="600" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">191</text>
     <text x="148" y="88" font-size="12" fill="#5c667a" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Stars earned</text>
@@ -48,7 +48,7 @@
     <rect x="426" y="166" width="12" height="66" rx="3" fill="#5c667a" opacity="0.45" />
     <rect x="445" y="148" width="12" height="84" rx="3" fill="#15803d" opacity="1" />
     <rect x="463" y="181" width="12" height="51" rx="3" fill="#5c667a" opacity="0.45" />
-    <rect x="481" y="200" width="12" height="32" rx="3" fill="#15803d" opacity="1" />
+    <rect x="481" y="197" width="12" height="35" rx="3" fill="#15803d" opacity="1" />
   <text x="24" y="256" font-size="11" fill="#5c667a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2026-06</text>
   <text x="496" y="256" text-anchor="end" font-size="11" fill="#5c667a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2026-12 · peak 96/wk</text>
 
