@@ -4,11 +4,11 @@
   <!-- Top header row -->
   <circle cx="29" cy="28" r="4" fill="#22c55e" />
   <text x="42" y="32" font-size="13" font-weight="500" fill="#eef0f5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">@aymenelouadi · activity &amp; languages</text>
-  <text x="816" y="32" text-anchor="end" font-size="12" fill="#8b94a8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">updated 2026-12-19</text>
+  <text x="816" y="32" text-anchor="end" font-size="12" fill="#8b94a8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">updated 2026-12-20</text>
 
   <!-- KPI strip -->
   
-    <text x="24" y="68" font-size="24" font-weight="600" fill="#eef0f5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">999</text>
+    <text x="24" y="68" font-size="24" font-weight="600" fill="#eef0f5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">1,000</text>
     <text x="24" y="88" font-size="12" fill="#8b94a8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Contributions (12m)</text>
     <text x="148" y="68" font-size="24" font-weight="600" fill="#eef0f5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">192</text>
     <text x="148" y="88" font-size="12" fill="#8b94a8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Stars earned</text>
@@ -23,32 +23,32 @@
   <!-- Left: 26-week contribution cadence -->
   <text x="24" y="132" font-size="12" fill="#a3a9b8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Weekly contribution cadence (26 weeks)</text>
   <line x1="24" y1="232" x2="496" y2="232" stroke="rgba(238, 240, 245, 0.06)" />
-  <rect x="27" y="219" width="12" height="13" rx="3" fill="#8b94a8" opacity="0.45" />
+  <rect x="27" y="228" width="12" height="4" rx="3" fill="rgba(238, 240, 245, 0.06)" opacity="1" />
     <rect x="45" y="228" width="12" height="4" rx="3" fill="rgba(238, 240, 245, 0.06)" opacity="1" />
-    <rect x="63" y="228" width="12" height="4" rx="3" fill="rgba(238, 240, 245, 0.06)" opacity="1" />
+    <rect x="63" y="224" width="12" height="8" rx="3" fill="#8b94a8" opacity="0.45" />
     <rect x="82" y="224" width="12" height="8" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="100" y="224" width="12" height="8" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="118" y="204" width="12" height="28" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="136" y="209" width="12" height="23" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="154" y="205" width="12" height="27" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="172" y="224" width="12" height="8" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="190" y="207" width="12" height="25" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="209" y="213" width="12" height="19" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="227" y="204" width="12" height="28" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="245" y="222" width="12" height="10" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="263" y="228" width="12" height="4" rx="3" fill="rgba(238, 240, 245, 0.06)" opacity="1" />
-    <rect x="281" y="224" width="12" height="8" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="299" y="222" width="12" height="10" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="318" y="178" width="12" height="54" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="336" y="201" width="12" height="31" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="354" y="192" width="12" height="40" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="372" y="218" width="12" height="14" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="390" y="209" width="12" height="23" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="408" y="166" width="12" height="66" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="426" y="148" width="12" height="84" rx="3" fill="#22c55e" opacity="1" />
-    <rect x="445" y="181" width="12" height="51" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="463" y="189" width="12" height="43" rx="3" fill="#8b94a8" opacity="0.45" />
-    <rect x="481" y="206" width="12" height="26" rx="3" fill="#22c55e" opacity="1" />
+    <rect x="100" y="204" width="12" height="28" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="118" y="209" width="12" height="23" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="136" y="205" width="12" height="27" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="154" y="224" width="12" height="8" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="172" y="207" width="12" height="25" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="190" y="213" width="12" height="19" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="209" y="204" width="12" height="28" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="227" y="222" width="12" height="10" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="245" y="228" width="12" height="4" rx="3" fill="rgba(238, 240, 245, 0.06)" opacity="1" />
+    <rect x="263" y="224" width="12" height="8" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="281" y="222" width="12" height="10" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="299" y="178" width="12" height="54" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="318" y="201" width="12" height="31" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="336" y="192" width="12" height="40" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="354" y="218" width="12" height="14" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="372" y="209" width="12" height="23" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="390" y="166" width="12" height="66" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="408" y="148" width="12" height="84" rx="3" fill="#22c55e" opacity="1" />
+    <rect x="426" y="181" width="12" height="51" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="445" y="189" width="12" height="43" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="463" y="205" width="12" height="27" rx="3" fill="#8b94a8" opacity="0.45" />
+    <rect x="481" y="228" width="12" height="4" rx="3" fill="#22c55e" opacity="1" />
   <text x="24" y="256" font-size="11" fill="#8b94a8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2026-06</text>
   <text x="496" y="256" text-anchor="end" font-size="11" fill="#8b94a8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">2026-12 · peak 96/wk</text>
 
